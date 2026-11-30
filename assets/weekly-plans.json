@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-01",
+    "title": "December 1–4, 2026",
+    "selected": [
+      {
+        "id": "gyudon-beef-bowls",
+        "amount": 4
+      },
+      {
+        "id": "hungarian-chicken-paprikash",
+        "amount": 4
+      },
+      {
+        "id": "smoky-seminole-pumpkin-white-bean-soup",
+        "amount": 4
+      },
+      {
+        "id": "cranberry-goat-cheese-rosemary-sourdough-focaccia",
+        "amount": 12
+      },
+      {
+        "id": "red-wine-braised-short-ribs",
+        "amount": 4
+      }
+    ]
+  },
+  {
     "id": "2026-11-20",
     "title": "November 20–26, 2026",
     "selected": [
