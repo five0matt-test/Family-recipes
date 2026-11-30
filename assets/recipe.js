@@ -18,7 +18,8 @@ document.querySelectorAll('.instruction-list li').forEach(li=>{
  button.addEventListener('click',()=>{const yes=li.classList.toggle('done-step');li.classList.toggle('active-step',yes);button.setAttribute('aria-pressed',String(yes))});li.replaceChildren(button);
 });
 // Focused cooking experience, with optional Screen Wake Lock.
-const steps=[...document.querySelectorAll('.instruction-list li')];
+const allSteps=[...document.querySelectorAll('.instruction-list li')];
+let steps=[];
 let activeStep=0, wakeLock=null, wantAwake=false;
 const panel=document.createElement('section');panel.className='cook-panel';panel.hidden=true;
 panel.setAttribute('aria-label','Step-by-step cooking');
@@ -26,7 +27,13 @@ panel.innerHTML='<div class="cook-head"><div><span class="cook-eyebrow">COOKING 
 const tools=document.querySelector('.recipe-tools');tools?.insertAdjacentElement('afterend',panel);
 const $=sel=>panel.querySelector(sel);
 $('.cook-title').textContent=document.querySelector('h1')?.textContent||'Recipe';
-steps.forEach((step,index)=>$('.cook-step-picker').append(new Option('Step '+(index+1),index)));
+function refreshCookSteps(){
+ const visibleSteps=allSteps.filter(step=>!step.closest('[hidden]'));
+ if(visibleSteps.length===steps.length&&visibleSteps.every((step,index)=>step===steps[index]))return;
+ steps=visibleSteps;
+ activeStep=0;
+ $('.cook-step-picker').replaceChildren(...steps.map((step,index)=>new Option('Step '+(index+1),index)));
+}
 $('.cook-step-picker').addEventListener('change',()=>{activeStep=Number($('.cook-step-picker').value);paintStep()});
 $('.cook-restart').addEventListener('click',()=>{activeStep=0;paintStep()});
 const completed=document.createElement('p');completed.className='cook-complete';completed.hidden=true;completed.setAttribute('role','status');tools?.insertAdjacentElement('afterend',completed);
@@ -38,7 +45,7 @@ async function acquireWake(){if(!wantAwake||!document.body.classList.contains('c
 $('.cook-wake-toggle').addEventListener('change',e=>{wantAwake=e.target.checked;if(wantAwake)acquireWake();else{releaseWake();awakeStatus('Off')}});
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&wantAwake)acquireWake();else if(document.visibilityState==='hidden'){releaseWake();awakeStatus(wantAwake?'Paused while app is hidden':'Off')}});
 function exitCook(){document.body.classList.remove('cooking-mode');panel.hidden=true;cook?.setAttribute('aria-pressed','false');if(cook)cook.textContent='Cooking mode';wantAwake=false;$('.cook-wake-toggle').checked=false;releaseWake();awakeStatus('Off');cook?.focus()}
-function enterCook(){completed.hidden=true;document.body.classList.add('cooking-mode');panel.hidden=false;cook?.setAttribute('aria-pressed','true');if(cook)cook.textContent='Exit cooking mode';paintStep();$('.cook-close').focus({preventScroll:true});panel.scrollIntoView({behavior:'smooth',block:'start'})}
+function enterCook(){refreshCookSteps();completed.hidden=true;document.body.classList.add('cooking-mode');panel.hidden=false;cook?.setAttribute('aria-pressed','true');if(cook)cook.textContent='Exit cooking mode';paintStep();$('.cook-close').focus({preventScroll:true});panel.scrollIntoView({behavior:'smooth',block:'start'})}
 cook?.addEventListener('click',()=>{if(document.body.classList.contains('cooking-mode'))exitCook();else enterCook()});
 $('.cook-close').addEventListener('click',exitCook);
 document.addEventListener('keydown',event=>{if(event.key==='Escape'&&document.body.classList.contains('cooking-mode'))exitCook()});
