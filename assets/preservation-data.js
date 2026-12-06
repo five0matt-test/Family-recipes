@@ -999,7 +999,7 @@ window.PRESERVATION_CATALOG={
       "source": "Family Recipes",
       "url": "",
       "flavor": "Korean",
-      "notes": "Fresh kkakdugi, chilled as soon as it is seasoned. Use within 3 days. Serve with japchae or rice.",
+      "notes": "Fresh kkakdugi, chilled as soon as it is seasoned. Use within 3 days. Serve with bulgogi or rice.",
       "amount": null,
       "page": "recipes/cubed-radish-kimchi.html",
       "referenceUrl": "https://www.maangchi.com/recipe/kkakdugi",
