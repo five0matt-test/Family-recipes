@@ -568,5 +568,159 @@
     ],
     "image": "miso-sablefish.jpg",
     "order": 18
+  },
+  {
+    "id": "lemongrass-chicken-vermicelli-bowls",
+    "name": "Vietnamese Lemongrass Chicken Vermicelli Bowls",
+    "cuisine": "Vietnamese",
+    "meal": "Dinner",
+    "minutes": 55,
+    "servings": 3,
+    "yieldText": "3 servings",
+    "tags": [
+      "Chicken"
+    ],
+    "ingredients": [
+      "1 lb boneless skinless chicken thighs",
+      "2 stalks lemongrass, tender inner cores finely minced",
+      "3 garlic cloves",
+      "3 Tbsp fish sauce, divided",
+      "2 Tbsp light brown sugar",
+      "1 Tbsp neutral oil",
+      "6 oz dry rice vermicelli",
+      "3 cups leaf lettuce, torn",
+      "1/2 cup cilantro and mint leaves, mixed",
+      "3 Tbsp lime juice",
+      "2 Tbsp granulated sugar",
+      "4 Tbsp warm water",
+      "Fresh sliced chiles, optional"
+    ],
+    "image": "lemongrass-chicken-vermicelli-bowls.jpg",
+    "order": 19
+  },
+  {
+    "id": "seminole-pumpkin-soup-rosemary-focaccia",
+    "name": "Seminole Pumpkin Soup with Seared Chicken and Rosemary Focaccia",
+    "cuisine": "American",
+    "meal": "Dinner",
+    "minutes": 195,
+    "servings": 3,
+    "yieldText": "3 servings",
+    "tags": [
+      "Chicken"
+    ],
+    "ingredients": [
+      "1 1/2 lb Seminole pumpkin, unpeeled and seeded",
+      "1 yellow onion, diced",
+      "3 garlic cloves, minced",
+      "1 tsp smoked paprika",
+      "1 tsp chopped fresh sage",
+      "1 can (15 oz) cannellini beans, drained and rinsed",
+      "2 1/2 cups low-sodium chicken broth",
+      "3/4 lb boneless skinless chicken thighs",
+      "2 Tbsp olive oil for the soup and chicken",
+      "1 tsp kosher salt for the soup and chicken, plus to taste",
+      "1/2 tsp black pepper",
+      "180 g bread flour",
+      "145 g lukewarm water",
+      "3/4 tsp instant yeast",
+      "3 g fine salt for the focaccia",
+      "2 Tbsp olive oil for the focaccia",
+      "1 Tbsp chopped fresh rosemary",
+      "Flaky salt, optional for the focaccia"
+    ],
+    "image": "seminole-pumpkin-soup-rosemary-focaccia.jpg",
+    "order": 20
+  },
+  {
+    "id": "korean-beef-japchae-chijimisai",
+    "name": "Korean Beef Japchae with Chijimisai and Radish Kimchi",
+    "cuisine": "Korean",
+    "meal": "Dinner",
+    "minutes": 40,
+    "servings": 3,
+    "yieldText": "3 servings",
+    "tags": [
+      "Beef"
+    ],
+    "ingredients": [
+      "6 oz dry Korean sweet potato noodles (dangmyeon)",
+      "3/4 lb sirloin steak, cut into thin strips",
+      "4 Tbsp soy sauce, divided",
+      "1 1/2 Tbsp brown sugar",
+      "2 Tbsp toasted sesame oil, divided",
+      "3 garlic cloves, minced",
+      "1/4 tsp black pepper",
+      "2 Tbsp neutral oil, divided",
+      "1 carrot, cut into matchsticks",
+      "1/2 yellow onion, thinly sliced",
+      "6 oz chijimisai, washed and chopped with stems separated",
+      "2 green onions, sliced",
+      "1 Tbsp toasted sesame seeds"
+    ],
+    "image": "korean-beef-japchae-chijimisai.jpg",
+    "order": 21
+  },
+  {
+    "id": "tuscan-herb-roasted-pork-tenderloin",
+    "name": "Tuscan Herb-Roasted Pork Tenderloin with Parmesan Cannellini Beans and Garlic-Lemon Collards",
+    "cuisine": "Italian-inspired",
+    "meal": "Dinner",
+    "minutes": 50,
+    "servings": 3,
+    "yieldText": "3 servings",
+    "tags": [
+      "Pork"
+    ],
+    "ingredients": [
+      "1 1/4 lb pork tenderloin, silver skin removed",
+      "2 tsp chopped fresh rosemary",
+      "2 tsp fresh thyme leaves, divided",
+      "1 tsp chopped fresh sage",
+      "1 tsp chopped fresh oregano",
+      "5 garlic cloves, minced and divided",
+      "3 Tbsp olive oil, divided",
+      "1 tsp kosher salt, plus to taste",
+      "1/2 tsp black pepper",
+      "1 can (15 oz) cannellini beans, drained and rinsed",
+      "1/2 cup low-sodium chicken broth",
+      "1/3 cup finely grated Parmesan",
+      "1 lb collard greens, stems removed and leaves thinly sliced",
+      "1 lemon, zested and juiced"
+    ],
+    "image": "tuscan-herb-roasted-pork-tenderloin.jpg",
+    "order": 22
+  },
+  {
+    "id": "greek-feta-stuffed-bifteki",
+    "name": "Greek Feta-Stuffed Bifteki with Lemon-Roasted Potatoes and Garden Salad",
+    "cuisine": "Greek",
+    "meal": "Dinner",
+    "minutes": 65,
+    "servings": 3,
+    "yieldText": "3 servings",
+    "tags": [
+      "Beef"
+    ],
+    "ingredients": [
+      "1 lb ground beef",
+      "1/4 cup plain breadcrumbs",
+      "2 Tbsp milk",
+      "1/4 cup grated yellow onion, squeezed dry",
+      "2 garlic cloves, minced and divided",
+      "1 Tbsp chopped fresh oregano, divided",
+      "2 Tbsp chopped flat-leaf parsley",
+      "3 oz feta, cut into 3 pieces",
+      "1 1/4 lb Yukon Gold potatoes, cut into wedges",
+      "2 lemons, zested and juiced",
+      "1/3 cup low-sodium chicken broth",
+      "3 Tbsp olive oil, divided",
+      "1 tsp kosher salt, divided, plus to taste",
+      "1/2 tsp black pepper, divided",
+      "4 cups garden leaf lettuce, torn",
+      "4 radishes, thinly sliced"
+    ],
+    "image": "greek-feta-stuffed-bifteki.jpg",
+    "order": 23
   }
 ]

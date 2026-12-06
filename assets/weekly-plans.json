@@ -1,5 +1,43 @@
 [
   {
+    "id": "2026-12-06",
+    "title": "December 6–10, 2026",
+    "selected": [
+      {
+        "id": "lemongrass-chicken-vermicelli-bowls",
+        "amount": 3
+      },
+      {
+        "id": "seminole-pumpkin-soup-rosemary-focaccia",
+        "amount": 3
+      },
+      {
+        "id": "korean-beef-japchae-chijimisai",
+        "amount": 3
+      },
+      {
+        "id": "tuscan-herb-roasted-pork-tenderloin",
+        "amount": 3
+      },
+      {
+        "id": "greek-feta-stuffed-bifteki",
+        "amount": 3
+      },
+      {
+        "id": "preservation-p28",
+        "amount": 1
+      },
+      {
+        "id": "preservation-p40",
+        "amount": 1
+      },
+      {
+        "id": "preservation-p20",
+        "amount": 1
+      }
+    ]
+  },
+  {
     "id": "2026-12-01",
     "title": "December 1–4, 2026",
     "selected": [

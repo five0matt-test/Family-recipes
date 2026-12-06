@@ -54,6 +54,7 @@ window.PRESERVATION_CATALOG={
     "Broccoli",
     "Carrots",
     "Daikon radish",
+    "Korean radish",
     "Potatoes",
     "Yellow onions",
     "Green onions",
@@ -516,8 +517,8 @@ window.PRESERVATION_CATALOG={
       "notes": "Use for pasta, grilled chicken, sandwiches and vegetable bowls. For best flavor use within 2–3 months. Do not can pesto or store homemade garlic-in-oil pesto unrefrigerated.",
       "amount": null,
       "page": "recipes/basil-pesto-freezer-cubes.html",
-      "referenceUrl": "https://nchfp.uga.edu/how/freeze/vegetable/freezing-pesto/",
-      "photo": "../assets/preservation-images/basil-pesto-freezer-cubes.jpg",
+      "referenceUrl": "https://nchfp.uga.edu/how/freeze/vegetables/freezing-pesto/",
+      "photo": "../images/basil-pesto-freezer-cubes-december.jpg",
       "reviewStatus": "Original recipe — not laboratory validated"
     },
     {
@@ -712,7 +713,7 @@ window.PRESERVATION_CATALOG={
         "grams": 226.796185,
         "label": "8 oz carrots"
       },
-      "photo": "../images/pickled-carrot-daikon.jpg"
+      "photo": "../images/pickled-carrot-daikon-december.jpg"
     },
     {
       "id": "p29",
@@ -982,6 +983,28 @@ window.PRESERVATION_CATALOG={
         "label": "2 oz cilantro"
       },
       "photo": "../images/cilantro-citrus-salsa-starter.jpg"
+    },
+    {
+      "id": "p40",
+      "title": "Korean Cubed Radish Kimchi (Kkakdugi)",
+      "crops": [
+        "Korean radish",
+        "Daikon radish",
+        "Green onions",
+        "Garlic"
+      ],
+      "method": "Refrigerator pickling",
+      "storage": "Refrigerated",
+      "minutes": 45,
+      "source": "Family Recipes",
+      "url": "",
+      "flavor": "Korean",
+      "notes": "Fresh kkakdugi, chilled as soon as it is seasoned. Use within 3 days. Serve with japchae or rice.",
+      "amount": null,
+      "page": "recipes/cubed-radish-kimchi.html",
+      "referenceUrl": "https://www.maangchi.com/recipe/kkakdugi",
+      "reviewStatus": "Original recipe — not laboratory validated",
+      "photo": "../images/cubed-radish-kimchi-december.jpg"
     }
   ]
 };

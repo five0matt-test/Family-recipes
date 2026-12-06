@@ -4,7 +4,7 @@ const root=path.resolve(__dirname,'..'),scope={window:{}};vm.runInNewContext(fs.
 const catalog=scope.window.PRESERVATION_CATALOG,recipes=catalog.entries.filter(e=>e.page),added=recipes.filter(e=>e.photo?.startsWith("../images/")),batches=catalog.entries.filter(e=>e.batch);
 const base=process.env.TEST_BASE_URL||'http://127.0.0.1:8765/';
 (async()=>{
-assert.equal(recipes.length,30);assert.equal(added.length,19);assert.equal(batches.length,20);assert.equal(catalog.entries.length,39);
+assert.equal(recipes.length,31);assert.equal(added.length,21);assert.equal(batches.length,20);assert.equal(catalog.entries.length,40);
 assert.ok(catalog.entries.every(e=>e.page||/^https:\/\//.test(e.url)),'every project resolves to recipe or external procedure');
 assert.ok(!catalog.entries.find(e=>e.id==='p14').batch,'never scale external fermentation');
 for(const engine of (process.env.TEST_BROWSERS||'chromium,webkit').split(',')){
@@ -30,6 +30,6 @@ for(const engine of (process.env.TEST_BROWSERS||'chromium,webkit').split(',')){
   await p.evaluate(()=>localStorage.removeItem('familyRecipes.harvestPlan.v1'));await p.goto(base+'preservation/harvest.html');await p.locator('#planCrop').selectOption(e.batch.crop);await p.locator('#planUnit').selectOption('g');await p.locator('#planAmount').fill(String(e.batch.grams*2));await p.locator('#planAddHarvest').click();await p.locator('#planRecipeSelect').selectOption(e.id);await p.locator('#planBatches').fill('2');await p.locator('#planAddAllocation').click();assert.ok((await p.locator('#planRemaining').innerText()).includes('0 lb'),e.title+' exact allocation');await p.locator('#planAddAllocation').click();assert.ok((await p.locator('#planMessage').innerText()).includes('Not enough'),e.title+' over-allocation');
   const [download]=await Promise.all([p.waitForEvent('download'),p.locator('#planExport').click()]);const txt=fs.readFileSync(await download.path(),'utf8');assert.ok(txt.includes(e.title)&&txt.includes(e.page)&&txt.includes('2 batch(es)'),e.title+' export');
  }
- assert.deepEqual(errors,[]);console.log('PASS',engine,'19 new recipes: schema/ingredients/directions, 1280/390/320 layout + 200% text, print visibility, helper links; 15 new primary-crop allocations/validation/downloads'+(process.env.AXE_SCRIPT_PATH?'; axe scans':'; axe SKIPPED'));await b.close();
+ assert.deepEqual(errors,[]);console.log('PASS',engine,'21 photographed recipes: schema/ingredients/directions, 1280/390/320 layout + 200% text, print visibility, helper links; 15 new primary-crop allocations/validation/downloads'+(process.env.AXE_SCRIPT_PATH?'; axe scans':'; axe SKIPPED'));await b.close();
 }
 })().catch(e=>{console.error(e);process.exit(1)});

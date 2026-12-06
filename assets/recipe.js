@@ -4,8 +4,11 @@ const id=document.querySelector('.recipe-tools')?.dataset.recipeId;if(!id)return
 const key='familyRecipesFavoritesV1',recentKey='familyRecipesRecentV1';
 const load=k=>{try{return JSON.parse(localStorage.getItem(k)||'[]')}catch{return []}};
 const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+const batch=document.querySelector('.recipe-tools')?.dataset.scaleUnit==='batches';
+if(!batch){
 const recent=[id,...load(recentKey).filter(x=>x!==id)].slice(0,12);save(recentKey,recent);
 const fav=document.querySelector('.recipe-tools .favorite-toggle');function renderFav(){let yes=load(key).includes(id);fav.setAttribute('aria-pressed',String(yes));fav.textContent=yes?'♥ Saved favorite':'♡ Save favorite'}renderFav();fav.addEventListener('click',()=>{let arr=load(key);save(key,arr.includes(id)?arr.filter(x=>x!==id):[...arr,id]);renderFav()});
+}
 document.querySelector('.print-btn')?.addEventListener('click',()=>window.print());
 const cook=document.querySelector('.cook-toggle');
 // Preserve list semantics; native buttons provide keyboard activation and state.
@@ -52,8 +55,8 @@ document.addEventListener('keydown',event=>{if(event.key==='Escape'&&document.bo
 window.addEventListener('pagehide',releaseWake);
 $('.cook-prev').addEventListener('click',()=>{activeStep=Math.max(0,activeStep-1);paintStep()});
 $('.cook-next').addEventListener('click',()=>{if(activeStep===steps.length-1){exitCook();completed.textContent='Cooking finished. Pantry inventory has not been changed.';completed.hidden=false;activeStep=0;return}activeStep++;paintStep()});
-document.querySelector('.serving-minus')?.setAttribute('aria-label','Decrease servings');
-document.querySelector('.serving-plus')?.setAttribute('aria-label','Increase servings');
+document.querySelector('.serving-minus')?.setAttribute('aria-label',batch?'Decrease batches':'Decrease servings');
+document.querySelector('.serving-plus')?.setAttribute('aria-label',batch?'Increase batches':'Increase servings');
 const base=Number(document.querySelector('.recipe-tools')?.dataset.baseServings),out=document.querySelector('.serving-output');if(!base||!out)return;let servings=base;
 const fractionMap={'¼':.25,'½':.5,'¾':.75,'⅓':1/3,'⅔':2/3,'⅛':.125,'⅜':.375,'⅝':.625,'⅞':.875};
 function fraction(s){s=s.trim();if(fractionMap[s])return fractionMap[s];if(/^\d+\/\d+$/.test(s)){const [a,b]=s.split('/').map(Number);return a/b}return Number(s)}

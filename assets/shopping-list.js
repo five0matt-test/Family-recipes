@@ -23,7 +23,7 @@ export function initShoppingList({transport}={}){
   for(const heading of document.querySelectorAll('#shoppingRows>.shopping-aisle'))heading.hidden=![...document.querySelectorAll('#shoppingRows>.shopping-item')].some(li=>li.dataset.aisle===heading.dataset.aisle&&!li.hidden);
  }
  $('shoppingHideChecked').onchange=()=>{hideChecked=$('shoppingHideChecked').checked;try{localStorage.setItem('familyRecipes.shoppingHideChecked.v1',String(hideChecked));}catch{}updateView();};
- function weekPreview(){const w=weeks.find(w=>w.id===$('shoppingWeek').value);$('shoppingWeekPreview').textContent=w?w.selected.length+' recipes, including linked sides and lunches. Review individual servings after adding.':'';}
+ function weekPreview(){const w=weeks.find(w=>w.id===$('shoppingWeek').value);$('shoppingWeekPreview').textContent=w?w.selected.length+' recipes, including any linked sides and preservation projects. Review servings and batches after adding.':'';}
  $('shoppingWeek').onchange=weekPreview;
  $('shoppingAddWeek').onclick=()=>{
   if(!state)return;const w=weeks.find(w=>w.id===$('shoppingWeek').value),multiple=Number($('shoppingWeekMultiplier').value);
