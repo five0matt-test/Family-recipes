@@ -600,10 +600,10 @@
   },
   {
     "id": "seminole-pumpkin-soup-rosemary-focaccia",
-    "name": "Seminole Pumpkin Soup with Seared Chicken and Rosemary Focaccia",
+    "name": "Seminole Pumpkin Soup with Seared Chicken and Rosemary Sourdough Focaccia",
     "cuisine": "American",
     "meal": "Dinner",
-    "minutes": 195,
+    "minutes": 1440,
     "servings": 3,
     "yieldText": "3 servings",
     "tags": [
@@ -621,10 +621,10 @@
       "2 Tbsp olive oil for the soup and chicken",
       "1 tsp kosher salt for the soup and chicken, plus to taste",
       "1/2 tsp black pepper",
-      "180 g bread flour",
-      "145 g lukewarm water",
-      "3/4 tsp instant yeast",
-      "3 g fine salt for the focaccia",
+      "150 g bread flour",
+      "115 g lukewarm water",
+      "60 g active sourdough starter (100% hydration)",
+      "4 g fine salt for the focaccia",
       "2 Tbsp olive oil for the focaccia",
       "1 Tbsp chopped fresh rosemary",
       "Flaky salt, optional for the focaccia"
