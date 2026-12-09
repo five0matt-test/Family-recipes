@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-11",
+    "title": "December 11–17, 2026",
+    "selected": [
+      {
+        "id": "greek-feta-stuffed-bifteki",
+        "amount": 3
+      },
+      {
+        "id": "field-peas-snaps-smoked-sausage",
+        "amount": 3
+      },
+      {
+        "id": "tomatillo-cascabel-chicken",
+        "amount": 3
+      },
+      {
+        "id": "chinese-ginger-scallion-beef-broccoli",
+        "amount": 3
+      },
+      {
+        "id": "parmesan-pork-cutlets-lemon-orzo",
+        "amount": 3
+      }
+    ]
+  },
+  {
     "id": "2026-12-06",
     "title": "December 6–10, 2026",
     "selected": [

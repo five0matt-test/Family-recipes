@@ -746,5 +746,129 @@
     ],
     "image": "korean-beef-bulgogi-chijimisai.jpg",
     "order": 24
+  },
+  {
+    "id": "field-peas-snaps-smoked-sausage",
+    "name": "Field Peas and Snaps with Smoked Sausage, Collards and Cornbread",
+    "cuisine": "American",
+    "meal": "Dinner",
+    "minutes": 70,
+    "servings": 3,
+    "yieldText": "3 servings",
+    "tags": [
+      "Pork"
+    ],
+    "ingredients": [
+      "1 lb fresh or frozen field peas and snaps blend",
+      "8 oz fully cooked smoked sausage, sliced",
+      "1 yellow onion, diced",
+      "3 garlic cloves, minced and divided",
+      "3 cups low-sodium chicken broth, divided",
+      "2 Tbsp neutral oil, divided",
+      "1/2 tsp black pepper",
+      "1/2 tsp kosher salt, plus more to taste",
+      "1 lb collard greens, stems removed and leaves thinly sliced",
+      "1 Tbsp pepper vinegar, plus more at the table",
+      "3/4 cup yellow cornmeal",
+      "1/4 cup all-purpose flour",
+      "1 1/2 tsp baking powder",
+      "1/4 tsp baking soda",
+      "3/4 cup buttermilk",
+      "1 egg",
+      "2 Tbsp unsalted butter, melted"
+    ],
+    "image": "field-peas-snaps-smoked-sausage.jpg",
+    "order": 25
+  },
+  {
+    "id": "tomatillo-cascabel-chicken",
+    "name": "Chicken Thighs in Roasted Tomatillo–Cascabel Salsa with Lime Slaw",
+    "cuisine": "Mexican",
+    "meal": "Dinner",
+    "minutes": 55,
+    "servings": 3,
+    "yieldText": "3 servings",
+    "tags": [
+      "Chicken"
+    ],
+    "ingredients": [
+      "1 1/4 lb boneless skinless chicken thighs",
+      "3 dried cascabel chiles",
+      "1 dried guajillo chile",
+      "1 dried árbol chile, optional for a hot serving salsa",
+      "12 oz tomatillos, husked and rinsed",
+      "1/4 white onion",
+      "2 garlic cloves, unpeeled",
+      "1/3 cup low-sodium chicken broth, plus more as needed",
+      "1 1/2 Tbsp neutral oil",
+      "3/4 tsp kosher salt, divided",
+      "3 cups finely shredded green cabbage",
+      "2 Tbsp lime juice",
+      "1/4 cup chopped cilantro",
+      "6 corn tortillas"
+    ],
+    "image": "tomatillo-cascabel-chicken.jpg",
+    "order": 26
+  },
+  {
+    "id": "chinese-ginger-scallion-beef-broccoli",
+    "name": "Chinese Ginger-Scallion Beef and Broccoli with Jasmine Rice",
+    "cuisine": "Chinese",
+    "meal": "Dinner",
+    "minutes": 40,
+    "servings": 3,
+    "yieldText": "3 servings",
+    "tags": [
+      "Beef"
+    ],
+    "ingredients": [
+      "1 lb flank steak or sirloin, thinly sliced across the grain",
+      "1 cup jasmine rice",
+      "12 oz broccoli florets",
+      "4 green onions, whites and greens separated",
+      "1 Tbsp grated fresh ginger",
+      "2 garlic cloves, minced",
+      "3 Tbsp low-sodium soy sauce, divided",
+      "1 Tbsp Shaoxing wine or dry sherry",
+      "1 Tbsp oyster sauce",
+      "2 tsp brown sugar",
+      "2 tsp cornstarch, divided",
+      "1/3 cup low-sodium beef broth",
+      "2 Tbsp neutral oil, divided",
+      "1 tsp toasted sesame oil",
+      "Chili crisp, optional for serving"
+    ],
+    "image": "chinese-ginger-scallion-beef-broccoli.jpg",
+    "order": 27
+  },
+  {
+    "id": "parmesan-pork-cutlets-lemon-orzo",
+    "name": "Crispy Parmesan Pork Cutlets with Lemon-Butter Orzo and Roasted Green Beans",
+    "cuisine": "Italian-inspired",
+    "meal": "Dinner",
+    "minutes": 40,
+    "servings": 3,
+    "yieldText": "3 servings",
+    "tags": [
+      "Pork"
+    ],
+    "ingredients": [
+      "3 boneless pork chops, about 4 oz each",
+      "1/4 cup all-purpose flour",
+      "1 egg",
+      "3/4 cup panko breadcrumbs",
+      "1/3 cup finely grated Parmesan",
+      "1/2 tsp garlic powder",
+      "3/4 tsp kosher salt, divided",
+      "1/4 tsp black pepper",
+      "Olive oil spray for the cutlets",
+      "3/4 cup dry orzo",
+      "2 Tbsp unsalted butter",
+      "1 lemon, zested and juiced",
+      "12 oz green beans, trimmed",
+      "1 Tbsp olive oil"
+    ],
+    "image": "parmesan-pork-cutlets-lemon-orzo.jpg",
+    "order": 28
   }
 ]

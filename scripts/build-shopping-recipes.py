@@ -9,8 +9,8 @@ def recipe(path):
 items=[]
 for path in sorted((root/'recipes').glob('*.html')):
  text,data=recipe(path)
- match=re.search(r'data-recipe-id="([^"]+)"',text)
- if not match or path.stem!=match[1]:continue # Alternate methods share a dish's ingredients.
+ match=re.search(r'data-shopping-recipe-id="([^"]+)"',text) or re.search(r'data-recipe-id="([^"]+)"',text)
+ if not match or path.stem!=match[1]:continue # Alternate methods share ingredients unless they explicitly opt in.
  servings=int(re.search(r'data-base-servings="(\d+)"',text)[1])
  items.append(dict(id=match[1],name=data['name'],href='../recipes/'+path.name,group='Meals and sides',mode='servings',baseAmount=servings,ingredients=data['recipeIngredient']))
 text=(root/'assets/preservation-data.js').read_text()
