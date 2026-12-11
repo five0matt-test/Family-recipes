@@ -870,5 +870,51 @@
     ],
     "image": "parmesan-pork-cutlets-lemon-orzo.jpg",
     "order": 28
+  },
+  {
+    "id": "three-bean-venison-chili",
+    "name": "Three-Bean Venison Chili with Toasted Chiles",
+    "cuisine": "American",
+    "meal": "Dinner",
+    "minutes": 520,
+    "servings": 20,
+    "yieldText": "20 party servings",
+    "tags": [
+      "Venison",
+      "Slow Cooker"
+    ],
+    "ingredients": [
+      "4 dried ancho chiles",
+      "4 dried guajillo chiles",
+      "3 dried cascabel chiles",
+      "1/2 dried chipotle chile, optional",
+      "1 1/2 cups low-sodium beef stock for purée",
+      "3 lb ground venison",
+      "3 Tbsp beef tallow or neutral oil",
+      "2 large yellow onions, diced",
+      "1 red bell pepper, diced",
+      "1 green bell pepper, diced",
+      "8 garlic cloves, minced",
+      "2 x 4-oz cans mild diced green chiles",
+      "2 x 15-oz cans dark red kidney beans, drained and rinsed",
+      "2 x 15-oz cans pinto beans, drained and rinsed",
+      "2 x 15-oz cans black beans, drained and rinsed",
+      "2 x 28-oz cans fire-roasted diced tomatoes",
+      "1 x 15-oz can tomato sauce",
+      "1 x 6-oz can tomato paste",
+      "1/2–1 cup additional beef stock, as needed",
+      "3 Tbsp mild American chili powder",
+      "2 Tbsp whole cumin seeds",
+      "2 1/2 tsp whole coriander seeds",
+      "2 tsp Mexican oregano, crushed",
+      "2 tsp sweet paprika",
+      "2 tsp freshly ground black pepper",
+      "2 tsp fine sea salt, initially",
+      "2 Tbsp Worcestershire sauce",
+      "2 bay leaves",
+      "1–2 Tbsp apple cider vinegar"
+    ],
+    "image": "thick-beef-chili.jpg",
+    "order": 29
   }
 ]
