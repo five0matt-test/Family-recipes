@@ -1708,5 +1708,23 @@
       "2 bay leaves",
       "1–2 Tbsp apple cider vinegar"
     ]
+  },
+  {
+    "id": "smoky-arbol-chipotle-hot-sauce",
+    "name": "Smoky Árbol & Chipotle Hot Sauce",
+    "href": "../recipes/smoky-arbol-chipotle-hot-sauce.html",
+    "group": "Meals and sides",
+    "mode": "servings",
+    "baseAmount": 1,
+    "ingredients": [
+      "8 dried árbol chiles",
+      "1 dried chipotle chile",
+      "2 dried cascabel chiles",
+      "2 garlic cloves, peeled",
+      "1/2 cup water",
+      "1/4 cup apple cider vinegar",
+      "1/2 tsp fine sea salt",
+      "1/2 tsp sugar"
+    ]
   }
 ]
