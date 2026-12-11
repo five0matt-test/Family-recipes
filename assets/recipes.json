@@ -916,5 +916,29 @@
     ],
     "image": "thick-beef-chili.jpg",
     "order": 29
+  },
+  {
+    "id": "smoky-arbol-chipotle-hot-sauce",
+    "name": "Smoky Árbol & Chipotle Hot Sauce",
+    "cuisine": "Mexican-inspired",
+    "meal": "Condiment",
+    "minutes": 20,
+    "servings": 1,
+    "yieldText": "1 batch (3/4 cup)",
+    "tags": [
+      "30 Minutes or Less",
+      "Condiment"
+    ],
+    "ingredients": [
+      "8 dried árbol chiles",
+      "1 dried chipotle chile",
+      "2 dried cascabel chiles",
+      "2 garlic cloves, peeled",
+      "1/2 cup water",
+      "1/4 cup apple cider vinegar",
+      "1/2 tsp fine sea salt",
+      "1/2 tsp sugar"
+    ],
+    "order": 30
   }
 ]
