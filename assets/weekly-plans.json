@@ -1,21 +1,7 @@
 [
   {
-    "id": "2026-12-18",
-    "title": "December 18–24, 2026",
-    "selected": [
-      {
-        "id": "three-bean-venison-chili",
-        "amount": 20
-      },
-      {
-        "id": "smoky-arbol-chipotle-hot-sauce",
-        "amount": 1
-      }
-    ]
-  },
-  {
     "id": "2026-12-11",
-    "title": "December 11–17, 2026",
+    "title": "December 11–18, 2026",
     "selected": [
       {
         "id": "greek-feta-stuffed-bifteki",
@@ -36,6 +22,14 @@
       {
         "id": "parmesan-pork-cutlets-lemon-orzo",
         "amount": 3
+      },
+      {
+        "id": "three-bean-venison-chili",
+        "amount": 20
+      },
+      {
+        "id": "smoky-arbol-chipotle-hot-sauce",
+        "amount": 1
       }
     ]
   },
