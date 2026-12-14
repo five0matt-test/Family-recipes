@@ -1726,5 +1726,24 @@
       "1/2 tsp fine sea salt",
       "1/2 tsp sugar"
     ]
+  },
+  {
+    "id": "roasted-salsa-roja",
+    "name": "Roasted Mexican Restaurant-Style Salsa Roja",
+    "href": "../recipes/roasted-salsa-roja.html",
+    "group": "Meals and sides",
+    "mode": "servings",
+    "baseAmount": 1,
+    "ingredients": [
+      "6 Roma tomatoes (about 1 1/2 lb)",
+      "2 serrano peppers",
+      "1/4 medium white onion",
+      "2 garlic cloves, unpeeled",
+      "1/4 cup fresh cilantro, loosely packed",
+      "1 Tbsp fresh lime juice",
+      "3/4 tsp kosher salt, or to taste",
+      "2–4 Tbsp water, as needed",
+      "1 bag tortilla chips, for serving"
+    ]
   }
 ]
