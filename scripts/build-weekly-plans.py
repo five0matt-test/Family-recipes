@@ -7,7 +7,13 @@ plans=[]
 for date,body in re.findall(r'<article class="plan-card" data-start-date="([^"]+)">(.*?)</article>',(root/'plans/index.html').read_text(),re.S):
     title=re.sub('<[^>]+>','',re.search(r'<summary>(.*?)</summary>',body,re.S)[1])
     selected=[]
-    for href, amount in re.findall(r'href="([^"]+)"(?: data-shopping-amount="([1-9][0-9]*)")?',body):
+    for anchor in re.findall(r'<a\b[^>]*>',body):
+        if re.search(r'\bdata-shopping-optional="true"',anchor):continue
+        href_match=re.search(r'\bhref="([^"]+)"',anchor)
+        if not href_match:continue
+        href=href_match[1]
+        amount_match=re.search(r'\bdata-shopping-amount="([1-9][0-9]*)"',anchor)
+        amount=amount_match[1] if amount_match else None
         recipe=recipes_by_href.get(href)
         if recipe and not any(x['id']==recipe['id'] for x in selected):
             selected.append({'id':recipe['id'],'amount':int(amount) if amount else recipe['baseAmount']})

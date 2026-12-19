@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-24",
+    "title": "Christmas Eve · December 24, 2026",
+    "selected": [
+      {
+        "id": "smoked-picanha",
+        "amount": 3
+      },
+      {
+        "id": "christmas-chimichurri",
+        "amount": 3
+      },
+      {
+        "id": "farofa-de-bacon",
+        "amount": 3
+      },
+      {
+        "id": "mandioca-frita",
+        "amount": 3
+      },
+      {
+        "id": "couve-a-mineira",
+        "amount": 3
+      },
+      {
+        "id": "pao-de-queijo",
+        "amount": 3
+      }
+    ]
+  },
+  {
     "id": "2026-12-19",
     "title": "December 19–23, 2026",
     "selected": [

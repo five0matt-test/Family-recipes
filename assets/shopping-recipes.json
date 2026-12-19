@@ -1889,5 +1889,146 @@
       "1 1/2 Tbsp extra-virgin olive oil",
       "1/2 tsp sumac (optional)"
     ]
+  },
+  {
+    "id": "smoked-picanha",
+    "name": "Brazilian-Style Smoked Picanha (Reverse-Seared)",
+    "href": "../recipes/smoked-picanha.html",
+    "group": "Meals and sides",
+    "mode": "servings",
+    "baseAmount": 3,
+    "ingredients": [
+      "1 3/4 lb whole picanha roast (top sirloin cap), fat cap intact",
+      "2 tsp coarse kosher salt (adjust for roast weight and salt crystal size)",
+      "1 tsp neutral high-heat oil, if skillet searing"
+    ]
+  },
+  {
+    "id": "christmas-chimichurri",
+    "name": "Fresh Parsley Chimichurri",
+    "href": "../recipes/christmas-chimichurri.html",
+    "group": "Meals and sides",
+    "mode": "servings",
+    "baseAmount": 3,
+    "ingredients": [
+      "1/2 cup packed flat-leaf parsley, finely chopped",
+      "2 garlic cloves, minced",
+      "1 tsp dried oregano (or 1 Tbsp fresh oregano)",
+      "2 Tbsp red wine vinegar",
+      "1/4 cup extra-virgin olive oil",
+      "1/4 tsp kosher salt, plus more to taste",
+      "1 pinch red pepper flakes, optional",
+      "Black pepper to taste"
+    ]
+  },
+  {
+    "id": "farofa-de-bacon",
+    "name": "Brazilian Bacon Farofa (Farofa de Bacon)",
+    "href": "../recipes/farofa-de-bacon.html",
+    "group": "Meals and sides",
+    "mode": "servings",
+    "baseAmount": 3,
+    "ingredients": [
+      "2 slices thick-cut bacon, diced",
+      "1 Tbsp unsalted butter",
+      "1/4 small yellow onion, finely diced",
+      "1 garlic clove, minced",
+      "3/4 cup coarse toasted cassava flour (farinha de mandioca torrada, not tapioca starch)",
+      "1 Tbsp chopped flat-leaf parsley",
+      "Kosher salt and black pepper to taste"
+    ]
+  },
+  {
+    "id": "mandioca-frita",
+    "name": "Air-Fryer Mandioca Frita (Crispy Yuca)",
+    "href": "../recipes/mandioca-frita.html",
+    "group": "Meals and sides",
+    "mode": "servings",
+    "baseAmount": 3,
+    "ingredients": [
+      "1 lb commercially peeled frozen sweet yuca (cassava)",
+      "1 Tbsp neutral oil",
+      "1/2 tsp kosher salt, plus more to taste"
+    ]
+  },
+  {
+    "id": "couve-a-mineira",
+    "name": "Couve à Mineira (Brazilian Garlic Collard Greens)",
+    "href": "../recipes/couve-a-mineira.html",
+    "group": "Meals and sides",
+    "mode": "servings",
+    "baseAmount": 3,
+    "ingredients": [
+      "1 bunch collard greens (about 8–10 oz)",
+      "1 Tbsp olive oil",
+      "3 garlic cloves, thinly sliced",
+      "1/4 tsp kosher salt, plus to taste",
+      "Black pepper to taste"
+    ]
+  },
+  {
+    "id": "pao-de-queijo",
+    "name": "Pão de Queijo (Brazilian Cheese Bread)",
+    "href": "../recipes/pao-de-queijo.html",
+    "group": "Meals and sides",
+    "mode": "servings",
+    "baseAmount": 3,
+    "ingredients": [
+      "1 cup tapioca starch (about 120 g)",
+      "1/3 cup whole milk",
+      "2 Tbsp neutral oil",
+      "1/4 tsp fine salt",
+      "1 large egg, beaten",
+      "1/2 cup finely grated Parmesan",
+      "1/2 cup shredded low-moisture mozzarella"
+    ]
+  },
+  {
+    "id": "molho-a-campanha",
+    "name": "Molho à Campanha (Brazilian Tomato-Pepper Vinaigrette)",
+    "href": "../recipes/molho-a-campanha.html",
+    "group": "Meals and sides",
+    "mode": "servings",
+    "baseAmount": 3,
+    "ingredients": [
+      "1 medium ripe tomato, finely diced",
+      "1/4 small white onion, finely diced",
+      "1/4 green bell pepper, finely diced",
+      "2 Tbsp red wine vinegar",
+      "1 Tbsp extra-virgin olive oil",
+      "1 Tbsp water",
+      "2 Tbsp chopped flat-leaf parsley",
+      "1/4 tsp kosher salt, plus more to taste",
+      "Black pepper to taste"
+    ]
+  },
+  {
+    "id": "cinnamon-grilled-pineapple",
+    "name": "Brazilian-Style Cinnamon Grilled Pineapple",
+    "href": "../recipes/cinnamon-grilled-pineapple.html",
+    "group": "Meals and sides",
+    "mode": "servings",
+    "baseAmount": 3,
+    "ingredients": [
+      "1/2 medium fresh pineapple, peeled and cored",
+      "1 Tbsp brown sugar, optional",
+      "1/2 tsp ground cinnamon",
+      "1 tsp neutral oil"
+    ]
+  },
+  {
+    "id": "brazilian-garlic-rice",
+    "name": "Brazilian Garlic Rice (Arroz com Alho)",
+    "href": "../recipes/brazilian-garlic-rice.html",
+    "group": "Meals and sides",
+    "mode": "servings",
+    "baseAmount": 3,
+    "ingredients": [
+      "3/4 cup dry long-grain white rice",
+      "1 Tbsp olive oil",
+      "2 garlic cloves, finely minced",
+      "1 1/4 cups water (or amount specified on rice package)",
+      "1/4 tsp kosher salt, plus to taste"
+    ]
   }
 ]
