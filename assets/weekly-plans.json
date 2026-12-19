@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-19",
+    "title": "December 19–23, 2026",
+    "selected": [
+      {
+        "id": "chicken-piccata-sides",
+        "amount": 3
+      },
+      {
+        "id": "beef-mille-feuille-nabe",
+        "amount": 3
+      },
+      {
+        "id": "pot-roast-sides",
+        "amount": 3
+      },
+      {
+        "id": "ancho-guajillo-baby-back-ribs",
+        "amount": 3
+      },
+      {
+        "id": "frozen-corn-esquites",
+        "amount": 3
+      },
+      {
+        "id": "lebanese-beef-kafta",
+        "amount": 3
+      }
+    ]
+  },
+  {
     "id": "2026-12-11",
     "title": "December 11–18, 2026",
     "selected": [
