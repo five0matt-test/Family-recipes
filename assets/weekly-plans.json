@@ -1,5 +1,23 @@
 [
   {
+    "id": "2026-12-25",
+    "title": "Christmas Day · December 25, 2026",
+    "selected": [
+      {
+        "id": "cranberry-orange-cocktail-meatballs",
+        "amount": 6
+      },
+      {
+        "id": "southern-dijon-deviled-eggs",
+        "amount": 6
+      },
+      {
+        "id": "hot-spinach-artichoke-dip",
+        "amount": 6
+      }
+    ]
+  },
+  {
     "id": "2026-12-24",
     "title": "Christmas Eve · December 24, 2026",
     "selected": [
