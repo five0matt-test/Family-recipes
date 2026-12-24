@@ -1896,33 +1896,36 @@
   },
   {
     "id": "smoked-picanha",
-    "name": "Brazilian-Style Smoked Picanha (Reverse-Seared)",
+    "name": "Smoked & Sous Vide Picanha with Citrusy Lime Chimichurri (Cilantro-Free)",
     "href": "../recipes/smoked-picanha.html",
     "group": "Meals and sides",
     "mode": "servings",
-    "baseAmount": 3,
+    "baseAmount": 7,
     "ingredients": [
-      "1 3/4 lb whole picanha roast (top sirloin cap), fat cap intact",
-      "2 tsp coarse kosher salt (adjust for roast weight and salt crystal size)",
-      "1 tsp neutral high-heat oil, if skillet searing"
+      "2 picanha roasts (2–3 lbs each; 4–6 lbs total)",
+      "Kosher salt (1½ to 2 tsp per pound of beef)",
+      "Freshly cracked black pepper (½ to 1 tsp per pound of beef)"
     ]
   },
   {
     "id": "christmas-chimichurri",
-    "name": "Fresh Parsley Chimichurri",
+    "name": "Citrusy Lime & Parsley Chimichurri (Cilantro-Free)",
     "href": "../recipes/christmas-chimichurri.html",
     "group": "Meals and sides",
     "mode": "servings",
-    "baseAmount": 3,
+    "baseAmount": 7,
     "ingredients": [
-      "1/2 cup packed flat-leaf parsley, finely chopped",
-      "2 garlic cloves, minced",
-      "1 tsp dried oregano (or 1 Tbsp fresh oregano)",
-      "2 Tbsp red wine vinegar",
-      "1/4 cup extra-virgin olive oil",
-      "1/4 tsp kosher salt, plus more to taste",
-      "1 pinch red pepper flakes, optional",
-      "Black pepper to taste"
+      "2 cups packed fresh flat-leaf (Italian) parsley, leaves and tender stems, finely chopped",
+      "6–7 cloves garlic, finely minced or microplaned",
+      "1 Tbsp (3 tsp) finely grated lime zest",
+      "3 Tbsp fresh lime juice",
+      "3 Tbsp red wine vinegar",
+      "1 cup extra virgin olive oil",
+      "2 tsp dried Mexican oregano, crushed between fingers before adding",
+      "½ tsp ground cumin",
+      "¾ to 1 tsp crushed red pepper flakes, to taste",
+      "1½ tsp kosher salt, plus more to taste",
+      "½ tsp freshly ground black pepper"
     ]
   },
   {
